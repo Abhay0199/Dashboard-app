@@ -1,0 +1,94 @@
+.msg-box {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.msg-box.success {
+    background: #28a745;
+    color: #fff;
+}
+
+.msg-box.error {
+    background: #dc3545;
+    color: #fff;
+}
+
+.customers-container {
+    display: flex;
+    height: 100%;
+    background: #f9f9f9;
+}
+
+.customers-list {
+    width: 25%;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    background: #fff;
+}
+
+.customer-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #f1f1f1;
+    transition: background 0.3s;
+}
+
+.customer-item:hover {
+    background: #e0e0e0;
+}
+
+.customer-item.active {
+    background: #1e3c72;
+    color: #fff;
+}
+
+.customers-detail {
+    flex: 1;
+    padding: 20px;
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.btn {
+    padding: 8px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background: #1e3c72;
+    color: #fff;
+}
+
+.save-btn {
+    background: #28a745;
+    color: #fff;
+}
+
+.update-btn {
+    background: #007bff;
+    color: #fff;
+}
+
+.delete-btn {
+    background: #dc3545;
+    color: #fff;
+}
+
+.cancel-btn {
+    background: #6c757d;
+    color: #fff;
+}

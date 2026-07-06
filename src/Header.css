@@ -1,0 +1,85 @@
+.header {
+    position: fixed;
+    /* stays at top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(90deg, #3c7d8b, #66656b);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    /* ✅ more space on left & right */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+    /* gold accent */
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+    margin-right: 20px;
+    /* ✅ items stay in one line */
+}
+
+.btn {
+    background: #ecf2f2;
+    color: #3472de;
+    border: none;
+    padding: 6px 12px;
+    /* ✅ thoda extra padding */
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    white-space: nowrap;
+    /* ✅ text kabhi wrap nahi hoga */
+    overflow: visible;
+    /* ✅ pura text show hoga */
+}
+
+
+.search-bar {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+
+
+.btn:hover {
+    background: #ffd700;
+    color: #000;
+}

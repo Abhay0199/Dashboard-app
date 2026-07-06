@@ -1,38 +1,52 @@
-.App {
-  text-align: center;
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin-top: 70px;
+
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Header full width */
+.app-container>header,
+.app-container>div:first-child {
+    flex: 0 0 60px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Body: sidebar + content */
+.body-container {
+    display: flex;
+    flex: 1;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Sidebar */
+.body-container .sidebar {
+    flex: 0 0 220px;
+    /* desktop width */
+    background: antiquewhite;
+
+    overflow-y: auto;
 }
 
-.App-link {
-  color: #61dafb;
+/* Content */
+.content-container {
+    flex: 1;
+    background: #f4f6f9;
+    padding: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ✅ Responsive: on small screens sidebar collapses */
+@media (max-width: 768px) {
+    .body-container {
+        flex-direction: column;
+    }
+
+    .body-container .sidebar {
+        flex: 0 0 auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .content-container {
+        width: 100%;
+    }
 }
